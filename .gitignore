@@ -1,0 +1,10 @@
+# Microdados originais da PRF (cerca de 40 MB): obter_dados.py os baixa
+dados/datatran*.csv
+
+# Saída dos notebooks
+resultados/
+
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
